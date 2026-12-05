@@ -2,8 +2,7 @@
       "relation": ["delegate_permission/common.handle_all_urls"],
       "target": {
         "namespace": "android_app",
-        "package_name": "com.github.twa",
-        "sha256_cert_fingerprints": ["CF:C3:64:2E:EF:52:27:8B:C4:04:33:38:CD:77:91:98:B9:25:EE:3A:9A:07:10:DA:56:B9:CF:F2:05:AB:89:10"]
+        "package_name": "io.github.ahmeddotnet1_a11y.twa",
+        "sha256_cert_fingerprints": ["52:BF:E0:97:E8:AA:2C:1B:FC:1F:C6:21:D5:1E:F7:65:DD:1C:65:55:DB:DA:2D:76:A6:8C:3F:1B:8B:7D:C7:24"]
       }
     }]
-
